@@ -11,7 +11,7 @@ Candidates for inclusion:
 * kdab products: kdtools, kdcharts etc... http://www.kdab.com/kdab-products/
 * log4qt (http://log4qt.sourceforge.net/), 
 * qslog https://bitbucket.org/razvanpetru/qt-components/wiki/QsLog
-* Qtilities https://bitbucket.org/razvanpetru/qt-components/wiki/QsLog
+* Qtilities http://jpnaude.github.io/Qtilities/
 * https://qt.gitorious.org/qtplayground/qlogger/, https://qt.gitorious.org/qtplayground/qlogger/commits/f4ee68c887f02e42330d78c4e293fc4298e51e5a
 * http://pythonqt.sourceforge.net/
 * QDbf: https://code.google.com/p/qdbf/
