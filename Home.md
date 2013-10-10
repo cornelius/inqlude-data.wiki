@@ -8,7 +8,6 @@ Candidates for inclusion:
 * QtOptimization ->http://gitorious.org/qtoptimization/qtoptimization
 * qtffmpegwrapper : https://code.google.com/p/qtffmpegwrapper/
 * kdab products: kdtools, kdcharts etc... http://www.kdab.com/kdab-products/
-* log4qt (http://log4qt.sourceforge.net/), 
 * qslog https://bitbucket.org/razvanpetru/qt-components/wiki/QsLog
 * https://qt.gitorious.org/qtplayground/qlogger/, https://qt.gitorious.org/qtplayground/qlogger/commits/f4ee68c887f02e42330d78c4e293fc4298e51e5a
 * http://pythonqt.sourceforge.net/
@@ -66,7 +65,6 @@ Office 2007/2012 ribbon component
 
 ## General
 * http://qt-project.org/wiki/Category:Add-ons
-* http://qjson.sourceforge.net/contacts/ (json, LGPL)
 * http://log4qt.sourceforge.net/html/index.html (logging, Apache, looks a bit dead)
 * http://gitorious.org/ofi-labs (various stuff. Some experimental, some very nice)
 * http://jpnaude.github.io/Qtilities/
