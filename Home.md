@@ -15,8 +15,7 @@ Candidates for inclusion:
 * https://qt.gitorious.org/qtplayground/qlogger/, https://qt.gitorious.org/qtplayground/qlogger/commits/f4ee68c887f02e42330d78c4e293fc4298e51e5a
 * http://pythonqt.sourceforge.net/
 * QDbf: https://code.google.com/p/qdbf/
-* QSerialPort: http://sourceforge.net/projects/qserialport/ (NOT the
-* official Qt 5 module)
+* QSerialPort: http://sourceforge.net/projects/qserialport/ (NOT the official Qt 5 module)
 * QextSerialPort: http://sourceforge.net/projects/qextserialport/
 * QtComPort: http://kde-apps.org/content/show.php/?content=142378
 * QWebSocket: https://github.com/KurtPattyn/QWebSockets
