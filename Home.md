@@ -6,12 +6,10 @@ Candidates for inclusion:
 * http://code.google.com/p/google-diff-match-patch, http://code.google.com/p/google-diff-match-patch/source/browse/trunk/cpp/diff_match_patch.cpp)
 * QtModeling -> http://qt.gitorious.org/qt/qtmodeling / http://qt-project.org/wiki/QtModeling
 * QtOptimization ->http://gitorious.org/qtoptimization/qtoptimization
-* http://dev.libqxt.org/libqxt/wiki/Home
 * qtffmpegwrapper : https://code.google.com/p/qtffmpegwrapper/
 * kdab products: kdtools, kdcharts etc... http://www.kdab.com/kdab-products/
 * log4qt (http://log4qt.sourceforge.net/), 
 * qslog https://bitbucket.org/razvanpetru/qt-components/wiki/QsLog
-* Qtilities http://jpnaude.github.io/Qtilities/
 * https://qt.gitorious.org/qtplayground/qlogger/, https://qt.gitorious.org/qtplayground/qlogger/commits/f4ee68c887f02e42330d78c4e293fc4298e51e5a
 * http://pythonqt.sourceforge.net/
 * QDbf: https://code.google.com/p/qdbf/
@@ -21,7 +19,6 @@ Candidates for inclusion:
 * QWebSocket: https://github.com/KurtPattyn/QWebSockets
 * QJsonRpc: https://bitbucket.org/devonit/qjsonrpc
 * QtKOAuth (a.k.a. kQOAuth): http://www.johanpaul.com/blog/kqoauth/
-* QtitanRibbon: http://freecode.com/projects/qtitanribbon
 * QtGamepad: https://github.com/nezticle/qtgamepad
 * QtSpeech: http://lynxline.com/projects/qtspeech/
 * QtGoogleSpeech: https://github.com/niqt/QtGoogleSpeech
@@ -55,11 +52,6 @@ http://qt-project.org/forums/viewthread/18685/
 GPL + commercial
 http://www.kdab.com/kdab-products/kd-chart/
 
-### QWT
-QWT licence (LGPL with even less restrictions)
-http://qwt.sourceforge.net/
-
-### ZPlot
 Unknown licence (unreleased as of yet)
 http://qt-project.org/forums/viewthread/4209/
 http://gallery.theharmers.co.uk/index.php?/category/5
