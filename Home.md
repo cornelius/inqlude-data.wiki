@@ -32,3 +32,54 @@ Candidates for inclusion:
 * https://github.com/dancasimiro/qtuiotouch
 * http://www.qcustomplot.com
 * http://qtuio.sirbabyface.net/
+
+## Reports
+### NCReport
+Report engine & designer module
+commercial
+http://www.nocisoft.com/ncreport.html
+
+### Other options
+* http://www.kdab.com/kdab-products/kd-reports//[kdab.com]/
+* http://qt-apps.org/content/show.php/eXaro?content=78870/[qt-apps.org]/
+* http://qt-apps.org/content/show.php/TableView+Printer?content=76616/[qt-apps.org]/
+* http://qt-apps.org/content/show.php/TextPrinter?content=62383/[qt-apps.org]/
+
+## Charting
+### QTitanChart
+commercial
+http://www.devmachines.com/qtitanchart-overview.html
+http://qt-project.org/forums/viewthread/18685/
+
+### KD Chart
+GPL + commercial
+http://www.kdab.com/kdab-products/kd-chart/
+
+### QWT
+QWT licence (LGPL with even less restrictions)
+http://qwt.sourceforge.net/
+
+### ZPlot
+Unknown licence (unreleased as of yet)
+http://qt-project.org/forums/viewthread/4209/
+http://gallery.theharmers.co.uk/index.php?/category/5
+Animated charts
+By Sean Harmer (now @KDAB)
+
+## Ribbon
+### QtitanRibbon
+commercial licence
+http://www.devmachines.com/qtitanribbon-overview.html
+Office 2007/2012 ribbon component
+
+## General
+* http://qt-project.org/wiki/Category:Add-ons
+* http://qjson.sourceforge.net/contacts/ (json, LGPL)
+* http://log4qt.sourceforge.net/html/index.html (logging, Apache, looks a bit dead)
+* http://gitorious.org/ofi-labs (various stuff. Some experimental, some very nice)
+* http://jpnaude.github.io/Qtilities/
+* http://dev.libqxt.org/libqxt/wiki/Home (LGPL, assortment of very useful stuff)
+
+## Medical
+
+* http://www.commontk.org <http://www.commontk.org/> (Component framework, DICOM, etc. Apache license)
