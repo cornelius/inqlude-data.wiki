@@ -14,7 +14,6 @@ Candidates for inclusion:
 * QDbf: https://code.google.com/p/qdbf/
 * QSerialPort: http://sourceforge.net/projects/qserialport/ (NOT the official Qt 5 module)
 * QextSerialPort: http://sourceforge.net/projects/qextserialport/
-* QtComPort: http://kde-apps.org/content/show.php/?content=142378
 * QWebSocket: https://github.com/KurtPattyn/QWebSockets
 * QJsonRpc: https://bitbucket.org/devonit/qjsonrpc
 * QtKOAuth (a.k.a. kQOAuth): http://www.johanpaul.com/blog/kqoauth/
@@ -26,7 +25,6 @@ Candidates for inclusion:
 * QtLua: http://www.nongnu.org/libqtlua/
 * QScintilla: http://www.riverbankcomputing.com/software/qscintilla/intro
 * https://github.com/dancasimiro/qtuiotouch
-* http://www.qcustomplot.com
 * http://qtuio.sirbabyface.net/
 
 ## Reports
