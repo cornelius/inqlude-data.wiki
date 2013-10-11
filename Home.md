@@ -1,5 +1,7 @@
 ## Unreleased
 
+To be included as generic manifests without release information. Needs to be implemented first in the tools.
+
 * http://sourceforge.net/p/blackchocobo/code/HEAD/tree/FF7tk/, http://forums.qhimm.com/index.php?topic=12938.msg184462
 * QtModeling -> http://qt.gitorious.org/qt/qtmodeling / http://qt-project.org/wiki/QtModeling
 * QtOptimization ->http://gitorious.org/qtoptimization/qtoptimization
@@ -11,20 +13,13 @@
 * QtGoogleSpeech: https://github.com/niqt/QtGoogleSpeech
 * https://github.com/dancasimiro/qtuiotouch
 * http://qtuio.sirbabyface.net/
+* CuteTest: http://qt-project.org/forums/viewthread/14660/
 
 ## Missing direct links
 
 * kdab products: kdtools, kdcharts etc... http://www.kdab.com/kdab-products/
 
-## Candidates for inclusion:
-
-* http://www.vcreatelogic.com/products/gcf
-* CuteTest: http://qt-project.org/forums/viewthread/14660/
-* http://qtioccontainer.sourceforge.net/index.html
-* http://www.treefrogframework.org/
-* http://stefanfrings.de/qtwebapp/index-en.html
-
-## collections of libs
+## Collections of libs
 
 * http://qt-project.org/wiki/Category:Add-ons
 * http://qt-project.org/forums/viewforum/8/
