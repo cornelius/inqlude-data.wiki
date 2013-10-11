@@ -1,16 +1,16 @@
-Candidates for inclusion:
+## Unreleased
 
-* https://projects.kde.org/libqinfinity
 * http://sourceforge.net/p/blackchocobo/code/HEAD/tree/FF7tk/, http://forums.qhimm.com/index.php?topic=12938.msg184462
-* http://quazip.sourceforge.net/
-* http://code.google.com/p/google-diff-match-patch, http://code.google.com/p/google-diff-match-patch/source/browse/trunk/cpp/diff_match_patch.cpp)
 * QtModeling -> http://qt.gitorious.org/qt/qtmodeling / http://qt-project.org/wiki/QtModeling
 * QtOptimization ->http://gitorious.org/qtoptimization/qtoptimization
-* qtffmpegwrapper : https://code.google.com/p/qtffmpegwrapper/
-* kdab products: kdtools, kdcharts etc... http://www.kdab.com/kdab-products/
-* qslog https://bitbucket.org/razvanpetru/qt-components/wiki/QsLog
 * https://qt.gitorious.org/qtplayground/qlogger/, https://qt.gitorious.org/qtplayground/qlogger/commits/f4ee68c887f02e42330d78c4e293fc4298e51e5a
-* http://pythonqt.sourceforge.net/
+
+## Missing direct links
+
+* kdab products: kdtools, kdcharts etc... http://www.kdab.com/kdab-products/
+
+## Candidates for inclusion:
+
 * QDbf: https://code.google.com/p/qdbf/
 * QSerialPort: http://sourceforge.net/projects/qserialport/ (NOT the official Qt 5 module)
 * QextSerialPort: http://sourceforge.net/projects/qextserialport/
