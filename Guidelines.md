@@ -9,7 +9,7 @@ Here are some guidelines how to write the manifests.
 
 * The name of the library should be a string which is easy to handle from a program, but still is readable by humans.
 * The name should be all lower-case.
-* If it's a Qt binding to another library, make the name of the format "library-qt", where "library" is the name of the original library, which is wrapped, unless the bindings are explicitly released under a different name.
+* If it's a Qt binding to another library, make the name of the format "library-qt", where "library" is the name of the original library, which is wrapped, unless the bindings are explicitly released under a specific different name.
 
 ## Licenses
 
