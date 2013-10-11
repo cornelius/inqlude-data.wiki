@@ -1,3 +1,5 @@
+Here are some more libraries to add to Inqlude, which don't have manifests yet.
+
 ## Unreleased
 
 To be included as generic manifests without release information. Needs to be implemented first in the tools.
@@ -14,57 +16,23 @@ To be included as generic manifests without release information. Needs to be imp
 * https://github.com/dancasimiro/qtuiotouch
 * http://qtuio.sirbabyface.net/
 * CuteTest: http://qt-project.org/forums/viewthread/14660/
+* http://www.commontk.org <http://www.commontk.org/> (Component framework, DICOM, etc. Apache license)
 
 ## Missing direct links
 
 * kdab products: kdtools, kdcharts etc... http://www.kdab.com/kdab-products/
 
+## Proprietary libraries
+
+We want to add them, but we first need to implement showing them in a separate section.
+
+* http://www.nocisoft.com/ncreport.html
+* http://www.devmachines.com/qtitanchart-overview.html
+* http://www.devmachines.com/qtitanribbon-overview.html
+
 ## Collections of libs
+
+We need to cross-check, if there are any additional libraries there, which we haven't covered yet.
 
 * http://qt-project.org/wiki/Category:Add-ons
 * http://qt-project.org/forums/viewforum/8/
-
-## Reports
-### NCReport
-Report engine & designer module
-commercial
-http://www.nocisoft.com/ncreport.html
-
-### Other options
-* http://www.kdab.com/kdab-products/kd-reports//[kdab.com]/
-* http://qt-apps.org/content/show.php/eXaro?content=78870/[qt-apps.org]/
-* http://qt-apps.org/content/show.php/TableView+Printer?content=76616/[qt-apps.org]/
-* http://qt-apps.org/content/show.php/TextPrinter?content=62383/[qt-apps.org]/
-
-## Charting
-### QTitanChart
-commercial
-http://www.devmachines.com/qtitanchart-overview.html
-http://qt-project.org/forums/viewthread/18685/
-
-### KD Chart
-GPL + commercial
-http://www.kdab.com/kdab-products/kd-chart/
-
-Unknown licence (unreleased as of yet)
-http://qt-project.org/forums/viewthread/4209/
-http://gallery.theharmers.co.uk/index.php?/category/5
-Animated charts
-By Sean Harmer (now @KDAB)
-
-## Ribbon
-### QtitanRibbon
-commercial licence
-http://www.devmachines.com/qtitanribbon-overview.html
-Office 2007/2012 ribbon component
-
-## General
-* http://qt-project.org/wiki/Category:Add-ons
-* http://log4qt.sourceforge.net/html/index.html (logging, Apache, looks a bit dead)
-* http://gitorious.org/ofi-labs (various stuff. Some experimental, some very nice)
-* http://jpnaude.github.io/Qtilities/
-* http://dev.libqxt.org/libqxt/wiki/Home (LGPL, assortment of very useful stuff)
-
-## Medical
-
-* http://www.commontk.org <http://www.commontk.org/> (Component framework, DICOM, etc. Apache license)
