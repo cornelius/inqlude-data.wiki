@@ -26,6 +26,16 @@ Candidates for inclusion:
 * QScintilla: http://www.riverbankcomputing.com/software/qscintilla/intro
 * https://github.com/dancasimiro/qtuiotouch
 * http://qtuio.sirbabyface.net/
+* http://www.vcreatelogic.com/products/gcf
+* CuteTest: http://qt-project.org/forums/viewthread/14660/
+* http://qtioccontainer.sourceforge.net/index.html
+* http://www.treefrogframework.org/
+* http://stefanfrings.de/qtwebapp/index-en.html
+
+## collections of libs
+
+* http://qt-project.org/wiki/Category:Add-ons
+* http://qt-project.org/forums/viewforum/8/
 
 ## Reports
 ### NCReport
