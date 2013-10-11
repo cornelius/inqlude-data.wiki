@@ -4,6 +4,13 @@
 * QtModeling -> http://qt.gitorious.org/qt/qtmodeling / http://qt-project.org/wiki/QtModeling
 * QtOptimization ->http://gitorious.org/qtoptimization/qtoptimization
 * https://qt.gitorious.org/qtplayground/qlogger/, https://qt.gitorious.org/qtplayground/qlogger/commits/f4ee68c887f02e42330d78c4e293fc4298e51e5a
+* QDbf: https://code.google.com/p/qdbf/
+* QJsonRpc: https://bitbucket.org/devonit/qjsonrpc
+* QtGamepad: https://github.com/nezticle/qtgamepad
+* QtSpeech: http://lynxline.com/projects/qtspeech/
+* QtGoogleSpeech: https://github.com/niqt/QtGoogleSpeech
+* https://github.com/dancasimiro/qtuiotouch
+* http://qtuio.sirbabyface.net/
 
 ## Missing direct links
 
@@ -11,21 +18,6 @@
 
 ## Candidates for inclusion:
 
-* QDbf: https://code.google.com/p/qdbf/
-* QSerialPort: http://sourceforge.net/projects/qserialport/ (NOT the official Qt 5 module)
-* QextSerialPort: http://sourceforge.net/projects/qextserialport/
-* QWebSocket: https://github.com/KurtPattyn/QWebSockets
-* QJsonRpc: https://bitbucket.org/devonit/qjsonrpc
-* QtKOAuth (a.k.a. kQOAuth): http://www.johanpaul.com/blog/kqoauth/
-* QtGamepad: https://github.com/nezticle/qtgamepad
-* QtSpeech: http://lynxline.com/projects/qtspeech/
-* QtGoogleSpeech: https://github.com/niqt/QtGoogleSpeech
-* QtGStreamer: http://gstreamer.freedesktop.org/modules/qt-gstreamer.html
-* QCustomPlot: http://www.qcustomplot.com/
-* QtLua: http://www.nongnu.org/libqtlua/
-* QScintilla: http://www.riverbankcomputing.com/software/qscintilla/intro
-* https://github.com/dancasimiro/qtuiotouch
-* http://qtuio.sirbabyface.net/
 * http://www.vcreatelogic.com/products/gcf
 * CuteTest: http://qt-project.org/forums/viewthread/14660/
 * http://qtioccontainer.sourceforge.net/index.html
