@@ -19,7 +19,6 @@ To be included as generic manifests without release information. Needs to be imp
 * http://www.commontk.org <http://www.commontk.org/> (Component framework, DICOM, etc. Apache license)
 * QtHttp: https://qt.gitorious.org/qt/qthttp/source/e4afc84f38bf0fd9b2d07e0a9af31a79a8d48153
 * QtFtp: https://qt.gitorious.org/qt/qtftp/source/8f60c8c0adca6e6183fb31b528d306439ca2d2c1
-* FF7tk: http://sourceforge.net/p/blackchocobo/code/HEAD/tree/FF7tk/, http://forums.qhimm.com/index.php?topic=12938.msg184462
 
 ## Missing direct links
 
