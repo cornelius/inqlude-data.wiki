@@ -19,6 +19,7 @@ To be included as generic manifests without release information. Needs to be imp
 * http://www.commontk.org <http://www.commontk.org/> (Component framework, DICOM, etc. Apache license)
 * QtHttp: https://qt.gitorious.org/qt/qthttp/source/e4afc84f38bf0fd9b2d07e0a9af31a79a8d48153
 * QtFtp: https://qt.gitorious.org/qt/qtftp/source/8f60c8c0adca6e6183fb31b528d306439ca2d2c1
+* Kode: https://github.com/cornelius/kode
 
 ## Missing direct links
 
