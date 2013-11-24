@@ -17,6 +17,8 @@ We want to add them, but we first need to implement showing them in a separate s
 * http://www.devmachines.com/qtitanchart-overview.html
 * http://www.devmachines.com/qtitanribbon-overview.html
 
+More proprietary libraries listed at http://qt-project.org/wiki/Category:Add-ons
+
 ## Collections of libs
 
 We need to cross-check, if there are any additional libraries there, which we haven't covered yet.
