@@ -1,5 +1,9 @@
 Here are some more libraries to add to Inqlude, which don't have manifests yet.
 
+## To add
+
+* https://code.google.com/p/qdecimal/
+
 ## Unreleased
 
 * https://qt.gitorious.org/qtplayground/websockets (name conflict with qtwebsockets)
