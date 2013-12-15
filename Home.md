@@ -7,7 +7,6 @@ Here are some more libraries to add to Inqlude, which don't have manifests yet.
 ## Unreleased
 
 * https://qt.gitorious.org/qtplayground/websockets (name conflict with qtwebsockets)
-* https://github.com/dancasimiro/qtuiotouch (missing license)
 
 ## Missing direct links
 
